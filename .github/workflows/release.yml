@@ -16,9 +16,7 @@ on:
       version:
         description: "確かめる version（省略すると上流の最新 release）"
         required: false
-  schedule:
-    # 月に一度。上流に新しい release が無ければ、下の判定で何もせずに終わる。
-    - cron: "20 3 1 * *"
+  # 定期実行はしない。上流の release を出したあと、手で起こして確かめる。
 
 permissions:
   contents: read
@@ -55,17 +53,7 @@ jobs:
           echo "stamp=$version-${digest:0:12}" >> "$GITHUB_OUTPUT"
           echo "checking $version (stamp $version-${digest:0:12})"
 
-      # 前回と同じものなら、走らせても同じ答が出るだけである。目印が残って
-      # いれば確かめ済みとみなす。手で起こしたときは常に走らせる——人が
-      # 確かめたくて起こしたのだから。
-      - id: seen
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
-        with:
-          path: .release-checked
-          key: release-checked-${{ steps.target.outputs.stamp }}
-
       - name: install what a new user would have
-        if: github.event_name == 'workflow_dispatch' || steps.seen.outputs.cache-hit != 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq gcc ninja-build
@@ -75,11 +63,5 @@ jobs:
       # この配り方の目的であり、確かめる側がそれを持っていては確かめたことに
       # ならない。
       - name: check the published release
-        if: github.event_name == 'workflow_dispatch' || steps.seen.outputs.cache-hit != 'true'
         run: |
           ./scripts/check-release.sh "${{ steps.target.outputs.version }}"
-          date -u +%FT%TZ > .release-checked
-
-      - name: nothing new upstream
-        if: github.event_name != 'workflow_dispatch' && steps.seen.outputs.cache-hit == 'true'
-        run: echo "release ${{ steps.target.outputs.version }} was already checked; nothing to do"
