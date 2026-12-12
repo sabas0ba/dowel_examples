@@ -43,7 +43,9 @@ env:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # ubuntu-latest (26.04) には qemu-user-static の候補が無く、道具の導入で落ちる。
+    # 導入する道具一式が揃う版に固定する。
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
 
     steps:
