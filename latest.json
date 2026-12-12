@@ -1,10 +1,10 @@
 {
- "run_id": "33654556568",
+ "run_id": "48937662253",
  "run_attempt": "1",
- "run_url": "https://github.com/sabas0ba/dowel_examples/actions/runs/33654556568",
- "commit": "316882ed4e11d1b530cd3cc0ed465b19aa3a3aab",
+ "run_url": "https://github.com/sabas0ba/dowel_examples/actions/runs/48937662253",
+ "commit": "52dbb6195a5c5952bdf654010e6e1e6d0bd8bd32",
  "branch": "main",
- "started_at": "2026-09-02T16:25:11Z",
+ "started_at": "2026-12-12T05:44:48Z",
  "dowel_version": "dowel 0.1.0",
  "dowel_ref": "7512e7639fc7998916d2433b157d8d33b26d7428",
  "dowel_commit": "7512e7639fc7998916d2433b157d8d33b26d7428",
@@ -14,7 +14,7 @@
   {
    "name": "01-minimal",
    "root": "projects",
-   "duration_ms": 826,
+   "duration_ms": 191,
    "counts": {
     "pass": 10,
     "fail": 0,
@@ -72,7 +72,7 @@
   {
    "name": "02-config",
    "root": "projects",
-   "duration_ms": 6930,
+   "duration_ms": 903,
    "counts": {
     "pass": 34,
     "fail": 0,
@@ -227,7 +227,7 @@
   {
    "name": "03-features",
    "root": "projects",
-   "duration_ms": 275,
+   "duration_ms": 251,
    "counts": {
     "pass": 17,
     "fail": 0,
@@ -317,7 +317,7 @@
   {
    "name": "04-diagnostics",
    "root": "projects",
-   "duration_ms": 547,
+   "duration_ms": 508,
    "counts": {
     "pass": 94,
     "fail": 0,
@@ -732,7 +732,7 @@
   {
    "name": "05-incremental",
    "root": "projects",
-   "duration_ms": 1425,
+   "duration_ms": 1357,
    "counts": {
     "pass": 49,
     "fail": 0,
@@ -1128,7 +1128,7 @@
   {
    "name": "07-robustness",
    "root": "projects",
-   "duration_ms": 1296,
+   "duration_ms": 1395,
    "counts": {
     "pass": 145,
     "fail": 0,
@@ -1726,7 +1726,7 @@
   {
    "name": "08-lsp",
    "root": "projects",
-   "duration_ms": 12785,
+   "duration_ms": 12847,
    "counts": {
     "pass": 110,
     "fail": 0,
@@ -2184,7 +2184,7 @@
   {
    "name": "09-acquisition",
    "root": "projects",
-   "duration_ms": 46174,
+   "duration_ms": 36143,
    "counts": {
     "pass": 120,
     "fail": 0,
@@ -2684,7 +2684,7 @@
   {
    "name": "10-toolchain",
    "root": "projects",
-   "duration_ms": 2271,
+   "duration_ms": 2499,
    "counts": {
     "pass": 53,
     "fail": 0,
@@ -2914,7 +2914,7 @@
   {
    "name": "11-cross",
    "root": "projects",
-   "duration_ms": 1066,
+   "duration_ms": 445,
    "counts": {
     "pass": 17,
     "fail": 0,
@@ -3000,7 +3000,7 @@
   {
    "name": "12-store",
    "root": "projects",
-   "duration_ms": 1296,
+   "duration_ms": 1352,
    "counts": {
     "pass": 43,
     "fail": 0,
@@ -3190,7 +3190,7 @@
   {
    "name": "13-parallel",
    "root": "projects",
-   "duration_ms": 10929,
+   "duration_ms": 10700,
    "counts": {
     "pass": 18,
     "fail": 0,
@@ -3280,7 +3280,7 @@
   {
    "name": "14-scale",
    "root": "projects",
-   "duration_ms": 3371,
+   "duration_ms": 3003,
    "counts": {
     "pass": 17,
     "fail": 0,
@@ -3364,7 +3364,7 @@
   {
    "name": "15-cpp",
    "root": "projects",
-   "duration_ms": 5709,
+   "duration_ms": 3999,
    "counts": {
     "pass": 70,
     "fail": 0,
@@ -3672,7 +3672,7 @@
   {
    "name": "16-migrate",
    "root": "projects",
-   "duration_ms": 2518,
+   "duration_ms": 1829,
    "counts": {
     "pass": 87,
     "fail": 0,
@@ -4038,7 +4038,7 @@
   {
    "name": "17-deps",
    "root": "projects",
-   "duration_ms": 1261,
+   "duration_ms": 1083,
    "counts": {
     "pass": 83,
     "fail": 0,
@@ -4393,7 +4393,7 @@
   {
    "name": "18-tools",
    "root": "projects",
-   "duration_ms": 598,
+   "duration_ms": 561,
    "counts": {
     "pass": 33,
     "fail": 0,
@@ -4546,7 +4546,7 @@
   {
    "name": "19-artifacts",
    "root": "projects",
-   "duration_ms": 628,
+   "duration_ms": 575,
    "counts": {
     "pass": 35,
     "fail": 0,
@@ -4706,7 +4706,7 @@
   {
    "name": "20-cases",
    "root": "projects",
-   "duration_ms": 32487,
+   "duration_ms": 32507,
    "counts": {
     "pass": 62,
     "fail": 0,
@@ -4972,7 +4972,7 @@
   {
    "name": "21-debug",
    "root": "projects",
-   "duration_ms": 1179,
+   "duration_ms": 1295,
    "counts": {
     "pass": 32,
     "fail": 0,
@@ -5118,7 +5118,7 @@
   {
    "name": "22-bench",
    "root": "projects",
-   "duration_ms": 3278,
+   "duration_ms": 3171,
    "counts": {
     "pass": 34,
     "fail": 0,
@@ -5272,7 +5272,7 @@
   {
    "name": "23-probe",
    "root": "projects",
-   "duration_ms": 251,
+   "duration_ms": 224,
    "counts": {
     "pass": 23,
     "fail": 0,
@@ -5383,7 +5383,7 @@
   {
    "name": "24-install",
    "root": "projects",
-   "duration_ms": 1935,
+   "duration_ms": 1899,
    "counts": {
     "pass": 55,
     "fail": 0,
@@ -5622,7 +5622,7 @@
   {
    "name": "25-asm",
    "root": "projects",
-   "duration_ms": 799,
+   "duration_ms": 706,
    "counts": {
     "pass": 53,
     "fail": 0,
@@ -5853,7 +5853,7 @@
   {
    "name": "26-prebuilt",
    "root": "projects",
-   "duration_ms": 386,
+   "duration_ms": 358,
    "counts": {
     "pass": 28,
     "fail": 0,
@@ -5983,7 +5983,7 @@
   {
    "name": "27-generate",
    "root": "projects",
-   "duration_ms": 1705,
+   "duration_ms": 1939,
    "counts": {
     "pass": 55,
     "fail": 0,
@@ -6245,7 +6245,7 @@
   {
    "name": "28-progress",
    "root": "projects",
-   "duration_ms": 16025,
+   "duration_ms": 16245,
    "counts": {
     "pass": 19,
     "fail": 0,
@@ -6339,7 +6339,7 @@
   {
    "name": "29-tool-identity",
    "root": "projects",
-   "duration_ms": 5434,
+   "duration_ms": 5383,
    "counts": {
     "pass": 21,
     "fail": 0,
@@ -6441,7 +6441,7 @@
   {
    "name": "blink",
    "root": "apps",
-   "duration_ms": 3086,
+   "duration_ms": 2412,
    "counts": {
     "pass": 59,
     "fail": 0,
@@ -6695,7 +6695,7 @@
   {
    "name": "dsp",
    "root": "apps",
-   "duration_ms": 1970,
+   "duration_ms": 1777,
    "counts": {
     "pass": 60,
     "fail": 0,
@@ -6956,7 +6956,7 @@
   {
    "name": "hashx",
    "root": "apps",
-   "duration_ms": 3129,
+   "duration_ms": 3244,
    "counts": {
     "pass": 88,
     "fail": 0,
@@ -7328,7 +7328,7 @@
   {
    "name": "httpd",
    "root": "apps",
-   "duration_ms": 4731,
+   "duration_ms": 4479,
    "counts": {
     "pass": 36,
     "fail": 0,
@@ -7490,7 +7490,7 @@
   {
    "name": "jsonfmt",
    "root": "apps",
-   "duration_ms": 1731,
+   "duration_ms": 1645,
    "counts": {
     "pass": 39,
     "fail": 0,
@@ -7665,7 +7665,7 @@
   {
    "name": "plot",
    "root": "apps",
-   "duration_ms": 4400,
+   "duration_ms": 1683,
    "counts": {
     "pass": 42,
     "fail": 0,
@@ -7852,7 +7852,7 @@
   {
    "name": "vision",
    "root": "apps",
-   "duration_ms": 18336,
+   "duration_ms": 14061,
    "counts": {
     "pass": 32,
     "fail": 0,
@@ -7999,7 +7999,7 @@
   {
    "name": "winapp",
    "root": "apps",
-   "duration_ms": 5752,
+   "duration_ms": 4471,
    "counts": {
     "pass": 38,
     "fail": 0,
@@ -8169,7 +8169,7 @@
   {
    "name": "docs",
    "root": "projects",
-   "duration_ms": 84,
+   "duration_ms": 70,
    "counts": {
     "pass": 9,
     "fail": 0,
